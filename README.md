@@ -121,10 +121,20 @@ Prepare the workspace, download lab assets, and connect Power BI Desktop to a Fa
 
 ## Sub-Activity 1.4: Connect Copilot
 
-- [ ] Select **Home** > **Copilot**.
-- [ ] Select the created workspace.
-- [ ] Select **Connect**.
-- [ ] Verify that **Prep data for AI** is available on the ribbon.
+- Microsoft Fabric Portal
+
+- [X] Select **Home** > **Copilot**.
+- [X] Select the created workspace.
+- [X] Select **Connect**.
+- [X] Verify that **Prep data for AI** is available on the ribbon.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/38beeaf0-1542-4efa-bcc8-c64dedda69fa" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/dc496370-cfe7-470f-806b-c0197a15af57" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/276b83a8-77ff-4ae0-bc18-7db7b9620ad4" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e12e4f17-2e27-4cc3-83ee-9bdf27a5cc25" />
 
 ---
 
@@ -134,20 +144,20 @@ Remove technical fields that do not contribute to business-oriented AI experienc
 
 ## Sub-Activity 2.1: Open AI Schema Preparation
 
-- [ ] Select **Home** > **Prep data for AI**.
-- [ ] Open **Simplify the data schema**.
+- [X] Select **Home** > **Prep data for AI**.
+- [X] Open **Simplify the data schema**.
 
 ## Sub-Activity 2.2: Retain Business-Relevant Fields
 
 ### Customer Table
 
-- [ ] Keep only:
+- [X] Keep only:
   - `City`
   - `CustomerName`
 
 ### Date Table
 
-- [ ] Keep only:
+- [X] Keep only:
   - `Date`
   - `Day`
   - `Month`
@@ -155,7 +165,7 @@ Remove technical fields that do not contribute to business-oriented AI experienc
 
 ### Product Table
 
-- [ ] Keep only:
+- [X] Keep only:
   - `Category`
   - `ListPrice`
   - `ProductName`
@@ -164,7 +174,7 @@ Remove technical fields that do not contribute to business-oriented AI experienc
 
 ### Sales Table
 
-- [ ] Keep only:
+- [X] Keep only:
   - `LineTotal`
   - `OrderDate`
   - `OrderQty`
@@ -175,9 +185,11 @@ Remove technical fields that do not contribute to business-oriented AI experienc
   - `TotalCost`
   - `UnitPrice`
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2582b751-25b8-42fd-a74e-d2f00397cc14" />
+
 ## Sub-Activity 2.3: Apply Changes
 
-- [ ] Select **Apply**.
+- [X] Select **Apply**.
 
 ### Expected Result
 
