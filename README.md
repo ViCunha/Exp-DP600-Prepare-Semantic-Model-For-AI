@@ -209,8 +209,8 @@ The following field types are excluded:
 
 ### Validation
 
-- [ ] Confirm the `LoadDate` hierarchy is removed.
-- [ ] Confirm the dedicated `Date` table remains available for time analysis.
+- [X] Confirm the `LoadDate` hierarchy is removed.
+- [X] Confirm the dedicated `Date` table remains available for time analysis.
 
 ---
 
@@ -220,9 +220,9 @@ Provide business context, terminology, and AI guidance.
 
 ## Sub-Activity 3.1: Configure Instructions
 
-- [ ] Open **Prep data for AI**.
-- [ ] Select **Add AI instructions**.
-- [ ] Enter the following content:
+- [X] Open **Prep data for AI**.
+- [X] Select **Add AI instructions**.
+- [X] Enter the following content:
 
 ```text
 This model contains retail sales data for an outdoor recreation products company.
@@ -239,8 +239,10 @@ Analysis guidance:
 Data scope: This model covers retail sales from January 2024 through December 2025.
 ```
 
-- [ ] Select **Apply**.
-- [ ] Select **Close**.
+- [X] Select **Apply**.
+- [X] Select **Close**.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e512b8b2-38a5-41b7-9efd-7f2dd43c2c87" />
 
 ### Expected Result
 
@@ -250,14 +252,14 @@ Copilot uses business terminology and analysis guidance when interpreting questi
 
 # Activity 4: Create Verified Answers
 
-Configure predefined visual responses for frequently asked business questions.
+Configure predefined responses for frequently asked business questions.
 
 ## Sub-Activity 4.1: Create a Verified Answer for Total Sales
 
-- [ ] Select the **Total Sales** card visual.
-- [ ] Open the visual menu (**...**).
-- [ ] Select **Set verified answer**.
-- [ ] Add the following trigger phrases:
+- [X] Select the **Total Sales** card visual.
+- [X] Open the visual menu (**...**).
+- [X] Select **Set verified answer**.
+- [X] Add the following trigger phrases:
 
 ```text
 What were total sales?
@@ -265,13 +267,21 @@ Show me total revenue
 How much did we sell?
 ```
 
-- [ ] Select **Apply**.
+- [X] Select **Apply**.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a824fa81-6d34-4652-99ad-3298a16db26a" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4a9e817f-c296-4da5-b884-2cf9a0d95218" />
+
+> **Note**
+>
+> Deprecating Power BI Q&A
 
 ## Sub-Activity 4.2: Create a Verified Answer for Sales by Category
 
-- [ ] Select the **Sales by Category** visual.
-- [ ] Select **Set verified answer**.
-- [ ] Add the following trigger phrases:
+- [X] Select the **Sales by Category** visual.
+- [X] Select **Set verified answer**.
+- [X] Add the following trigger phrases:
 
 ```text
 Show me sales by category
@@ -279,8 +289,11 @@ Which product categories have the most sales?
 Break down revenue by product category
 ```
 
-- [ ] Select **Apply**.
-- [ ] Select **Close**.
+- [X] Select **Apply**.
+- [X] Select **Close**.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b77d83d3-2464-482e-b3fb-0daad0538948" />
+
 
 ### Expected Result
 
@@ -294,35 +307,43 @@ Add synonyms that improve natural language understanding.
 
 ## Sub-Activity 5.1: Open Q&A Setup
 
-- [ ] Select **Modeling** > **Q&A setup**.
-- [ ] Open the **Synonyms** tab.
+- [X] Select **Modeling** > **Q&A setup**.
+- [X] Open the **Synonyms** tab.
 
 ## Sub-Activity 5.2: Configure Customer Synonyms
 
-- [ ] Locate `Customer.CustomerName`.
-- [ ] Add:
+- [X] Locate `Customer.CustomerName`.
+- [X] Add:
 
 ```text
 buyer
 client
 ```
 
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/ec1da7bd-1445-4139-86e1-51b6a1831035" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8051499c-83e7-4ed8-a50c-9bdc3468d68b" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d674ea58-7d8c-413c-a061-0524d25f4104" />
+
 ## Sub-Activity 5.3: Configure Product Synonyms
 
-- [ ] Locate `Product.Category`.
-- [ ] Add:
+- [X] Locate `Product.Category`.
+- [X] Add:
 
 ```text
 item
 product category
 ```
 
-- [ ] Select **OK** when prompted to share approved synonyms.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/65a3f162-941b-4cd1-8926-bb1d5f2ce6b0" />
+
+- [X] Select **OK** when prompted to share approved synonyms.
 
 ## Sub-Activity 5.4: Configure Profit Margin Synonyms
 
-- [ ] Locate `Sales.Profit Margin`.
-- [ ] Add:
+- [X] Locate `Sales.Profit Margin`.
+- [X] Add:
 
 ```text
 margin
@@ -330,10 +351,13 @@ profit percentage
 profitability
 ```
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c42b34f4-c034-4fac-b9b4-2c14857afc6c" />
+
+
 ## Sub-Activity 5.5: Configure Total Sales Synonyms
 
-- [ ] Locate `Sales.Total Sales`.
-- [ ] Add:
+- [X] Locate `Sales.Total Sales`.
+- [X] Add:
 
 ```text
 income
@@ -341,7 +365,9 @@ revenue
 total revenue
 ```
 
-- [ ] Close **Q&A setup**.
+- [X] Close **Q&A setup**.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1844cf4f-8927-4b97-bff2-b9cce0ef43fb" />
 
 ### Expected Result
 
@@ -355,11 +381,20 @@ Make the semantic model available in Power BI Service.
 
 ## Sub-Activity 6.1: Publish the Report
 
-- [ ] Save the report.
-- [ ] Select **Publish**.
-- [ ] Choose the created workspace.
-- [ ] Wait for publishing to complete.
-- [ ] Open the published report.
+- [X] Save the report.
+- [X] Select **Publish**.
+- [X] Choose the created workspace.
+- [X] Wait for publishing to complete.
+- [X] Open the published report.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/25e43512-e689-496d-a426-da18f83a88fd" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a3ea1a79-e667-4fdd-bf72-e71979abaaeb" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6b7790b7-7a6a-4fa3-bcef-c34d2e4f93eb" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e8039765-f2e6-4931-8f7c-25d87063bc5f" />
+
 
 ### Expected Result
 
@@ -373,59 +408,79 @@ Confirm that semantic model preparation produces expected Copilot responses.
 
 ## Sub-Activity 7.1: Open Copilot
 
-- [ ] Open the published report.
-- [ ] Open the **Copilot** pane.
-- [ ] Select **Understand the data** if available.
+- [X] Open the published report.
+- [X] Open the **Copilot** pane.
+- [X] Select **Understand the data** if available.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2aa6f9b9-c7b3-4d5d-872a-652f5050f2a5" />
+
 
 ## Sub-Activity 7.2: Validate Verified Answers
 
-- [ ] Submit:
+- [X] Submit:
 
 ```text
 What were total sales?
 ```
 
-- [ ] Verify that the predefined **Total Sales** card is returned.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ae7d538a-8c24-4feb-bbfd-9f1c3b83e54b" />
 
-- [ ] Submit:
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/5c8dc59a-d025-414b-bf4e-b6081c1361a1" />
+
+- [X] Verify that the predefined **Total Sales** card is returned.
+
+- [X] Submit:
 
 ```text
 Show me sales by category
 ```
 
-- [ ] Verify that the predefined category chart is returned.
+- [X] Verify that the predefined category chart is returned.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4bf99f94-0a66-486d-8cc5-059142685ed9" />
+
 
 ## Sub-Activity 7.3: Validate Synonyms and AI Instructions
 
-- [ ] Submit:
+- [X] Submit:
 
 ```text
 Show me the top products by profitability
 ```
 
-- [ ] Open **How Copilot arrived at this answer (HCAAT)**.
-- [ ] Verify the use of **Profit Margin**.
-- [ ] Confirm hidden fields are not used.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a556cda9-cd68-4006-90af-04dc21b03867" />
+
+
+- [X] Open **How Copilot arrived at this answer (HCAAT)**.
+- [X] Verify the use of **Profit Margin**.
+- [X] Confirm hidden fields are not used.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1cd7d400-f60c-4f38-a173-e979521d5eb4" />
 
 ## Sub-Activity 7.4: Validate Open-Ended Queries
 
-- [ ] Submit:
+- [X] Submit:
 
 ```text
 Which city had the highest sales?
 ```
 
-- [ ] Open HCAAT.
-- [ ] Verify use of:
+- [X] Open HCAAT.
+- [X] Verify use of:
   - `City`
   - `Total Sales`
-- [ ] Confirm surrogate keys and ETL metadata are not referenced.
+- [X] Confirm surrogate keys and ETL metadata are not referenced.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/57e606d0-6f93-4f1e-97ee-049747bea19e" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e9f12fbc-b929-4bfe-96ee-4ecb7f48ed68" />
+
 
 ### Remediation
 
-- [ ] Update AI instructions if inaccurate responses occur.
-- [ ] Add new verified answers when appropriate.
-- [ ] Refine synonyms as needed.
+- [X] Update AI instructions if inaccurate responses occur.
+- [X] Add new verified answers when appropriate.
+- [X] Refine synonyms as needed.
 
 ---
 
@@ -435,11 +490,17 @@ Mark the semantic model as validated and ready for organizational AI usage.
 
 ## Sub-Activity 8.1: Configure Copilot Approval
 
-- [ ] Return to the workspace.
-- [ ] Refresh the browser if the semantic model is not visible.
-- [ ] Open the semantic model **Settings**.
-- [ ] Select **Copilot**.
-- [ ] Enable **Approved for Copilot**.
+- [X] Return to the workspace.
+- [X] Refresh the browser if the semantic model is not visible.
+- [X] Open the semantic model **Settings**.
+- [X] Select **Copilot**.
+- [X] Enable **Approved for Copilot**.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/af51a7d9-e8a3-4b63-a4c8-879a1c4db852" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6890bd41-1546-4448-ba8c-dd5f7c714dec" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/7a5561fe-9fc1-4ec6-96d0-89170c05f8e0" />
 
 ### Expected Result
 
@@ -454,10 +515,10 @@ Remove the lab environment after completion.
 
 ## Sub-Activity 9.1: Delete the Workspace
 
-- [ ] Open the workspace in Power BI Service.
-- [ ] Open **Workspace settings**.
-- [ ] Select **Other**.
-- [ ] Select **Remove this workspace**.
+- [X] Open the workspace in Power BI Service.
+- [X] Open **Workspace settings**.
+- [X] Select **Other**.
+- [X] Select **Remove this workspace**.
 
 ### Expected Result
 
@@ -498,9 +559,11 @@ Use **How Copilot arrived at this answer (HCAAT)** to inspect:
 
 ## References
 
+- [Deprecating Power BI Q&A](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/deprecating-power-bi-qa/5173970)
 - [30-prepare-model-ai.zip](https://github.com/MicrosoftLearning/mslearn-fabric/raw/refs/heads/main/Allfiles/Labs/30/30-prepare-model-ai.zip)
 - [30-snippets.txt](https://github.com/MicrosoftLearning/mslearn-fabric/raw/refs/heads/main/Allfiles/Labs/30/30-snippets.txt)
 - [Microsoft Fabric Licenses](https://learn.microsoft.com/fabric/enterprise/licenses)
 - [Power BI](https://app.powerbi.com/)
+- 
 - [Power BI Desktop Download](https://www.microsoft.com/download/details.aspx?id=58494)
 - [Prepare the Semantic Layer for AI in Microsoft Fabric](https://learn.microsoft.com/training/modules/fabric-prepare-semantic-layer/)
