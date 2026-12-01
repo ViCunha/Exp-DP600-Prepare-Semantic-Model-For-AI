@@ -564,6 +564,5 @@ Use **How Copilot arrived at this answer (HCAAT)** to inspect:
 - [30-snippets.txt](https://github.com/MicrosoftLearning/mslearn-fabric/raw/refs/heads/main/Allfiles/Labs/30/30-snippets.txt)
 - [Microsoft Fabric Licenses](https://learn.microsoft.com/fabric/enterprise/licenses)
 - [Power BI](https://app.powerbi.com/)
-- 
 - [Power BI Desktop Download](https://www.microsoft.com/download/details.aspx?id=58494)
 - [Prepare the Semantic Layer for AI in Microsoft Fabric](https://learn.microsoft.com/training/modules/fabric-prepare-semantic-layer/)
